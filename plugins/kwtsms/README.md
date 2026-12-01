@@ -43,7 +43,7 @@ Privacy policy: https://www.kwtsms.com/privacy.html
 
 ## Set up in 3 steps
 
-1. Open a free kwtSMS account: https://www.kwtsms.com/cportal/signup/
+1. Open a free kwtSMS account: https://www.kwtsms.com/cportal/signup/?utm_source=ai&utm_medium=readme&utm_campaign=integrations
 2. Copy your API username and API password from the API Information page of your account. They are not your mobile
    number or your account login. Use a separate API user for AI tools.
 3. In Claude Code, install the plugin and enter them in its settings:
@@ -72,7 +72,7 @@ https://github.com/kwtsms/kwtsms-mcp/releases/latest and open it with Claude.
 
 أرسل رسائل SMS من Claude عبر kwtSMS. اكتب ما تريد إرساله ولمن، فيكتب الرسالة ويصحح الأرقام ويعرض عدد النقاط قبل
 الإرسال، ولا يرسل إلا بموافقتك. الإرسال التجريبي لا يصل إلى الهاتف، والإرسال الفعلي متوقف حتى تفعّله من الإعدادات.
-افتح حساباً مجانياً على https://www.kwtsms.com/cportal/signup/ ثم انسخ اسم المستخدم وكلمة المرور من صفحة تفاصيل
+افتح حساباً مجانياً على https://www.kwtsms.com/cportal/signup/?utm_source=ai&utm_medium=readme&utm_campaign=integrations ثم انسخ اسم المستخدم وكلمة المرور من صفحة تفاصيل
 البوابة في حسابك.
 
 ## Support

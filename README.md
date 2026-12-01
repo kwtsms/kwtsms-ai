@@ -45,7 +45,7 @@ browser: enter your kwtSMS API username and password, pick your Sender ID, and c
 
 Older Claude Code: `claude plugin marketplace add kwtsms/kwtsms-ai`, then `claude plugin install kwtsms@kwtsms`.
 
-Get an API username and password from your kwtSMS account ([sign up](https://www.kwtsms.com/cportal/signup/)). Use a
+Get an API username and password from your kwtSMS account ([sign up](https://www.kwtsms.com/cportal/signup/?utm_source=ai&utm_medium=readme&utm_campaign=integrations)). Use a
 dedicated API user for AI tools, not your main login.
 
 ## Use it

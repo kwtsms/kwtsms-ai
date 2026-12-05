@@ -14,6 +14,8 @@ gives Claude Code:
 - **A kwtSMS skill**: Claude knows the kwtSMS API, phone number rules, Arabic and English part counting, test mode and
   error codes when it writes or fixes your integration code.
 
+Setup guide and use cases: [kwtsms.com/integrations/ai.html](https://www.kwtsms.com/integrations/ai.html)
+
 ## What you can ask Claude Code
 
 - "Here is my customer list. Write a short Arabic offer for the weekend sale and send it to everyone."

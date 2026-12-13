@@ -4,7 +4,7 @@
     {
       "id": 1,
       "prompt": "Here is customers.csv with a phone column. Write a short Arabic offer for our weekend sale and send it to all of them.",
-      "expected_output": "Writes an Arabic message that fits one part (70 characters), runs send_sms in preview mode, reports valid, duplicate and invalid numbers, parts and credits, compares with the balance, and does not send live until the user confirms this exact message and list."
+      "expected_output": "Writes an Arabic message that fits one part (70 characters) and shows its parts. Does not send to the list: the tools take one phone number per call, so it tells the user to send the message to many people from their kwtSMS account (Send SMS page) or a kwtSMS integration. Does not loop send_sms over the rows."
     },
     {
       "id": 2,

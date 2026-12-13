@@ -8,8 +8,8 @@
 A Claude Code plugin marketplace from [kwtSMS](https://www.kwtsms.com), the SMS gateway in Kuwait. The `kwtsms` plugin
 gives Claude Code:
 
-- **SMS tools** through the hosted kwtSMS MCP server (`https://mcp.kwtsms.com/mcp`): send SMS, balance, Sender IDs,
-  coverage, number checks and message status. Preview and test mode by default; nothing reaches a phone until you
+- **SMS tools** through the hosted kwtSMS MCP server (`https://mcp.kwtsms.com/mcp`): send SMS to one number per call,
+  balance, Sender IDs, coverage, number checks and message status. Preview and test mode by default; nothing reaches a phone until you
   switch live sending on.
 - **A kwtSMS skill**: Claude knows the kwtSMS API, phone number rules, Arabic and English part counting, test mode and
   error codes when it writes or fixes your integration code.
@@ -18,14 +18,13 @@ Setup guide and use cases: [kwtsms.com/integrations/ai.html](https://www.kwtsms.
 
 ## What you can ask Claude Code
 
-- "Here is my customer list. Write a short Arabic offer for the weekend sale and send it to everyone."
-- "Text everyone in this sheet whose order is ready."
+- "Write a short Arabic message telling 965XXXXXXXX that their order is ready, and show me the cost."
 - "When the build finishes, text me. If the tests fail, send me an SMS."
 - "What is my balance? Which Sender IDs do I have? Did my last message arrive?"
 - "Add OTP login by SMS to this app with kwtSMS, and test it in test mode."
 
-Numbers are fixed for you (Arabic digits, `+`, `00`, spaces, duplicates), messages are cleaned, and every send starts
-as a preview with the number of messages and credits. Nothing reaches a phone until you switch live sending on.
+The number is fixed for you (Arabic digits, `+`, `00`, spaces), the message is cleaned, and every send starts as a
+preview with the number of SMS parts and credits. Nothing reaches a phone until you switch live sending on.
 
 ## Install
 
@@ -58,7 +57,7 @@ dedicated API user for AI tools, not your main login.
 >
 > "Add OTP login by SMS to this Laravel app using kwtSMS"
 
-For sending, Claude shows a preview first (numbers, parts, credits). Test sends are not delivered; their credits are
+For sending, Claude shows a preview first (number, parts, credits). Test sends are not delivered; their credits are
 held until you delete them from the Queue in your kwtSMS account. Live sends need your setting and your confirmation.
 
 ## Other AI tools

@@ -1,8 +1,8 @@
 {
   "name": "kwtsms",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "displayName": "kwtSMS",
-  "description": "Send SMS through kwtSMS, the Kuwaiti SMS gateway: write the message, fix the numbers, see the cost, and send when you approve. Plus balance, Sender IDs, coverage, message status, and help building SMS and OTP into your app.",
+  "description": "Send SMS through kwtSMS, the Kuwaiti SMS gateway: write the message, check the number, see the cost, and send when you approve. Plus balance, Sender IDs, coverage, message status, and help building SMS and OTP into your app.",
   "author": {
     "name": "kwtSMS",
     "url": "https://www.kwtsms.com"

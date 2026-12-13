@@ -1,5 +1,6 @@
 # Skill indexers (skills.sh and others) read skills/<name>/SKILL.md at the repo root; the plugin keeps its own copy.
-# This check fails when the two copies differ.
+# The root copy is the plugin copy plus a final "## Addresses" section. The plugin folder text carries no web
+# addresses or commands (Claude plugin directory rule). This check fails when either is not true.
 name: skill-sync
 on:
   push:
@@ -12,4 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: diff -u plugins/kwtsms/skills/kwtsms/SKILL.md skills/kwtsms/SKILL.md
+      - run: diff -u plugins/kwtsms/skills/kwtsms/SKILL.md <(sed -n '/^## Addresses$/q;p' skills/kwtsms/SKILL.md | sed '$d')
+        shell: bash
+      - run: "! grep -nE 'https?://|www\\.|[a-z0-9-]+\\.(com|net|org|io|sh)\\b|/mcp|npm|npx|install' plugins/kwtsms/README.md plugins/kwtsms/skills/kwtsms/SKILL.md"
+        shell: bash

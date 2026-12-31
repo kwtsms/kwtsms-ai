@@ -140,7 +140,6 @@ and the server's allowed countries. "Did it arrive?": `get_message_status` with 
 | ERR002 | Required parameter missing | Check username, password, sender, mobile, message |
 | ERR003 | Wrong username or password | Use the API username and password, not the login |
 | ERR004 | No API access | Contact kwtSMS support |
-| ERR005 | Account blocked | Contact kwtSMS support |
 | ERR006, ERR025 | No valid numbers | Digits only with country code |
 | ERR007 | More than 200 numbers | Send in batches of 200 |
 | ERR008 | Sender ID banned | Use another approved Sender ID |
@@ -157,6 +156,5 @@ and the server's allowed countries. "Did it arrive?": `get_message_status` with 
 | ERR030 | Stuck in queue with error | Delete it from the Queue to recover credits |
 | ERR031, ERR032 | Bad language or spam | Rewrite the message |
 | ERR033 | No active coverage | Ask kwtSMS support |
-| ERR034 | Proxy or VPN IP | Send from a normal connection |
 | ERR035 | Daily international limit | Wait until tomorrow or ask support |
 | ERR036 | Emoji in the message | Remove emoji |
